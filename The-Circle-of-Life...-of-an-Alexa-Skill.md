@@ -28,17 +28,47 @@ When you talk to Alexa, like we just did here, it is called an "utterance".
 
 ### So we talk to Alexa, but how does Alexa communicate with us?
 
-Alexa listens for utterances, like this one, translates this information into a JSON `intent` that can be read by the server. The server holds all the possible reactions Alexa can deliver in response to your input, your utterance. In order for the server to select an appropriate response Alexa maps your utterance to an intent that matches an existing intent (an intent is a unique action within that skill) available to the server. Once matched, the server packages the intent in JSON and sends it back to you Alexa device where it is translated into speech for you to hear.
+Alexa listens for utterances, like this one, translates this information into a JSON `intent` that can be read by the server. 
 
-You've just learned Alexa's Interaction Model!
+The server holds all the possible reactions Alexa can deliver in response to your input, your utterance. 
+
+In order for the server to select an appropriate response Alexa maps your utterance to an intent that matches an existing intent (an intent is a unique action within that skill) available to the server. 
+
+Once matched, the server packages the intent in JSON and sends it back to you Alexa device where it is translated into speech for you to hear.
+
+🎉 _**You've just learned Alexa's Interaction Model!**_ 🎉🥳
 
 Let's recap:
-utterance - The user tells Alexa to do something
-JSON - the language of delivery between Alexa and the server
-lambda function - the server containing `intents` and how to handle them
-intent - unique actions within that Alexa skill
+Customer utterances map back to intents, intents translate to actions your skill can take. Your skill should include a variety of intents (the actionable keywords) because users may convey the same intent in a variety of ways. We want to set a wide net to capture the idea. Think about it, how many ways can you express a need to use the restroom? We have to think of as many possible ways a user could convey the same idea and write that in.
+
+Key vocab review:
+* utterance - The user tells Alexa to do something
+* JSON - the language of delivery between Alexa and the server
+* lambda function - the server containing `intents` and how to handle them
+* intent - unique actions within that Alexa skill
+
+### Don't worry, there's a UML for this
+_pending approval here on github_
 
 
+Notes below will be reformatted into this wiki, as well as further reading.
+
+
+***
+
+
+sources:
+
+[crowdbotics: How To Build A Custom Amazon Alexa Skill](https://medium.com/crowdbotics/how-to-build-a-custom-amazon-alexa-skill-step-by-step-my-favorite-chess-player-dcc0edae53fb)
+
+[amazon alexa: Build Your Design Artifact](https://developer.amazon.com/docs/alexa-design/build-artifact.html)
+
+
+
+***
+
+
+More notes
 
 ASK alexa skill kit is a collection of APIs and tools to do the heavy lifting for the voice user interface.
 
@@ -54,8 +84,6 @@ comms with alexa include 2 components:
 
 
 ### Interaction Model
-
-customer utterances map back to intents, intents translate to actions you skill can take. Your skill should include a variety of intents:
 
 our skill - speakEazy
 
@@ -76,13 +104,4 @@ How long will you be speaking?
 Do you want me to 
 
 
-
-
 **stretch goal, remember your topic*
-
-
-sources:
-
-[crowdbotics: How To Build A Custom Amazon Alexa Skill](https://medium.com/crowdbotics/how-to-build-a-custom-amazon-alexa-skill-step-by-step-my-favorite-chess-player-dcc0edae53fb)
-
-[amazon alexa: Build Your Design Artifact](https://developer.amazon.com/docs/alexa-design/build-artifact.html)
