@@ -1,3 +1,8 @@
+In this wiki you'll learn:
+ - the life cycle of alexa/user communication
+ - the major components involved in building a skill
+ - the anatomy of an alexa command and how it ties into the two bullets above this one
+
 ASK alexa skill kit is a collection of APIs and tools to do the heavy lifting for the voice user interface.
 
 what you need to command:
