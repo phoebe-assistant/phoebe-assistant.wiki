@@ -1,36 +1,48 @@
-In this wiki you'll learn:
- - the life cycle of alexa/user communication
- - the major components involved in building a skill
- - the anatomy of an alexa command and how it ties into the two bullets above this one
+> In this wiki you'll learn:
+>  - the life cycle of Alexa/user communication
+>  - the major components involved in building a skill
+>  - the anatomy of an Alexa command and how it ties into the two bullets above this one
+
+Before we dive in, know that Alexa is a device that acts as an interface for translating your speech request to a server, and translating the server's response into a speech response for you.
 
 # When a User meets an Alexa...
 
-When a user meets an Alexa, that user is going to ned to know how to sweet talk, Alexa style. 
+When a user meets an Alexa, that user is going to need to know how to sweet talk, Alexa style. 
 
-Alexa is looking for a particular speech pattern, we'll refer to this as the `utterance`. She will take the utterance, parse out the nuggets of info, translate it into JSON and send to it the lambda function which will match it with an appropriate handler that will generate a response, package it in JSON, send it back to alexa, who will interpret and speak the response back to the user. WHAT?! 
+To speak Alexa's love language your utterance needs to have some key ingredients so she can not only hear you, but make something useful out of what you're saying.
 
-Break it down:
+In its simplest form you'll need to say:
+```
+a trigger ('alexa') + a skill invocation name
 
-utterance - The user tells alexa to do something
-JSON - the language of delivery between alexa and the server
-lambda function - the server
+Example: "Alexa, start SpeakEazy!"
+```
+`Alexa` is a wake word, or trigger, which triggers Alexa to listen.
 
-To speak Alexa's love language your utternace needs to have some key ingredients so she can not only hear you, but make something useful out of what you're saying.
-
-Example: "`Alexa`, `start` `SpeakEazy`!"
-
-`Alexa` is a wake word, which triggers alexa to listen.
-
-`start` is a launch, it is going to act on a skill
+`start` is a keyword to launch a skill into action.
 
 `SpeakEazy` is the name of our skill and also the invocation for it--this is going to be acted on by launch.
 
-Alexa will translate this information into a JSON `intent` that can be read by the server.
+
+When you talk to Alexa, like we just did here, it is called an "utterance".
+
+### So we talk to Alexa, but how does Alexa communicate with us?
+
+Alexa listens for utterances, like this one, translates this information into a JSON `intent` that can be read by the server. The server holds all the possible reactions Alexa can deliver in response to your input, your utterance. In order for the server to select an appropriate response Alexa maps your utterance to an intent that matches an existing intent (an intent is a unique action within that skill) available to the server. Once matched, the server packages the intent in JSON and sends it back to you Alexa device where it is translated into speech for you to hear.
+
+You've just learned Alexa's Interaction Model!
+
+Let's recap:
+utterance - The user tells Alexa to do something
+JSON - the language of delivery between Alexa and the server
+lambda function - the server containing `intents` and how to handle them
+intent - unique actions within that Alexa skill
+
+
 
 ASK alexa skill kit is a collection of APIs and tools to do the heavy lifting for the voice user interface.
 
-what you need to command:
-trigger ('alexa')+skill invocation name
+
 
 ex 'alexa, open speakEazy'
 
