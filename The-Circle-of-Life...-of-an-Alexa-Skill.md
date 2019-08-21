@@ -3,6 +3,30 @@ In this wiki you'll learn:
  - the major components involved in building a skill
  - the anatomy of an alexa command and how it ties into the two bullets above this one
 
+# When a User meets an Alexa...
+
+When a user meets an Alexa, that user is going to ned to know how to sweet talk, Alexa style. 
+
+Alexa is looking for a particular speech pattern, we'll refer to this as the `utterance`. She will take the utterance, parse out the nuggets of info, translate it into JSON and send to it the lambda function which will match it with an appropriate handler that will generate a response, package it in JSON, send it back to alexa, who will interpret and speak the response back to the user. WHAT?! 
+
+Break it down:
+
+utterance - The user tells alexa to do something
+JSON - the language of delivery between alexa and the server
+lambda function - the server
+
+To speak Alexa's love language your utternace needs to have some key ingredients so she can not only hear you, but make something useful out of what you're saying.
+
+Example: "Alexa, start SpeakEazy!"
+
+"Alexa" is a wake word, which triggers alexa to listen.
+
+"start" is a launch, it is going to act on a skill
+
+"SpeakEazy" is the name of our skill and also the invocation for it--this is going to be acted on by launch.
+
+Alexa will translate this information into a JSON `intent` that can be read by the server.
+
 ASK alexa skill kit is a collection of APIs and tools to do the heavy lifting for the voice user interface.
 
 what you need to command:
