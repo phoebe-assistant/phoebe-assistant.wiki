@@ -17,13 +17,13 @@ lambda function - the server
 
 To speak Alexa's love language your utternace needs to have some key ingredients so she can not only hear you, but make something useful out of what you're saying.
 
-Example: "Alexa, start SpeakEazy!"
+Example: "`Alexa`, `start` `SpeakEazy`!"
 
-"Alexa" is a wake word, which triggers alexa to listen.
+`Alexa` is a wake word, which triggers alexa to listen.
 
-"start" is a launch, it is going to act on a skill
+`start` is a launch, it is going to act on a skill
 
-"SpeakEazy" is the name of our skill and also the invocation for it--this is going to be acted on by launch.
+`SpeakEazy` is the name of our skill and also the invocation for it--this is going to be acted on by launch.
 
 Alexa will translate this information into a JSON `intent` that can be read by the server.
 
