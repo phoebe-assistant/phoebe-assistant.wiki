@@ -34,6 +34,8 @@ Straight from the horse's mouth:
 
 So that is a little bit about Lambda, not too deep, but enough to get us acquainted so we can look at it from an Alexa framework.
 
+Source: [AWS Lambda](https://aws.amazon.com/lambda/?sc_channel=EL&sc_campaign=Animation_2015_vid&sc_medium=YouTube_SEO&sc_content=vdeo034&sc_detail=ANIMATION&sc_country=US)
+
 ## Lambda +Alexa
 
 Since we just talked about geography, you should also know that Alexa skills are only supported in a couple regions--this goes back to keeping our financial eggs in one basket so we aren't spinning up cross-regionally! You can host skills in:
@@ -42,14 +44,17 @@ Since we just talked about geography, you should also know that Alexa skills are
 * US East (N. Virginia)
 * US West (Oregon)
 
-
+Source:
+[Host a Custom Skill as an AWS Lambda Function](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html)
 When you create a custom skill, you create either an AWS Lambda function or a web service that can handle requests from Alexa.
 
 code must consist of 2 parts:
 * Recognize each incoming request that Alexa sends
 * Return an appropriate response
 
-[Handle Requests Sent by Alexa](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html)
+
+
+Source: [Handle Requests Sent by Alexa](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html)
 
 How will lambda handle requests from alexa?
 first it needs to make sure that the skills match: verfiy the incoming skill--prevents malicious devloper fomr making skills utilizing your endpoint and sending them to your service. Skill id is used to verify this
