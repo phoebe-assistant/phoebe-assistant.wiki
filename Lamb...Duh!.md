@@ -28,6 +28,7 @@ You can edit code directly in the lambda console and test it by invoking your fu
 * For example, if you are using dynamo through AWS in one region, say Ohio, but you are spinning up Lambda from Portland, you run the risk of seeing increased costs. Instead, try to keep all your resources in one region to reduce costs in the beginning.
 
 EC2 is elastic compute cloud--it's the virtual machine that backs our lambda functions.
+![virtual machines still come from real machines... in PDX](https://jmkhael.io/content/images/2017/05/serverless-meme.jpg)
 
 Straight from the horse's mouth:
 > Data transferred between Amazon S3, Amazon Glacier, Amazon DynamoDB, Amazon SES, Amazon SQS, Amazon Kinesis, Amazon ECR, Amazon SNS, or Amazon SimpleDB and AWS Lambda functions in the same AWS Region is free. [More info on pricing here!](http://aws.amazon.com/lambda/pricing/)
@@ -44,8 +45,23 @@ Since we just talked about geography, you should also know that Alexa skills are
 * US East (N. Virginia)
 * US West (Oregon)
 
+### Getting Started...
+*More in-depth info in [this](https://github.com/phoebe-assistant/phoebe-assistant/wiki/AWS-ASK-in-SDK-for-Node.js) wiki.*
+
+#### ...With a Template
+If you go the template route, ASK SDK (alexa skills kit software development kit) for Node has great resources ( *so I've read* ) but in order to use it you'll need 4 components at the ready:
+1. Lambda function - your code
+2. SDK dependencies - prevents you from loading up the node modules
+3. Trigger - grants Alexa invocation permissions for your function
+4. Role - with regard to the function. This outlines what AWS resources the function can access.
+
+#### From scratch
+
+
 Source:
 [Host a Custom Skill as an AWS Lambda Function](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html)
+
+### Handling Requests
 When you create a custom skill, you create either an AWS Lambda function or a web service that can handle requests from Alexa.
 
 code must consist of 2 parts:
