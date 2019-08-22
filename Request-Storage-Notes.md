@@ -5,7 +5,7 @@
   * Act 2: Capture the Response from the Customer, and Check If the Answer is Correct (AnswerHandler)
   * Act 3: Get the Final Score (FinalScoreHandler)
 
-* Start off by creating a new handler that will be responsible for reading the memory challenge stories to the customer. Call it `StoryHandler`.
+1. Start off by creating a new handler that will be responsible for reading the memory challenge stories to the customer. Call it `StoryHandler`.
 
 ```JavaScript
 const StoryHandler = {
@@ -17,3 +17,9 @@ const StoryHandler = {
   }
 };
 ```
+
+2. Set conditions for the requests this handler is capable of handling
+
+* The request routing is based on a “can you handle this?” concept, which means that every handler lays out the specific condition/s that it is capable of handling.
+
+3. Add the logic that should execute if canHandle returns true
