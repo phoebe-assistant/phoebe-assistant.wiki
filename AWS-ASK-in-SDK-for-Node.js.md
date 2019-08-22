@@ -25,3 +25,4 @@
 * these are built in methods in the ASK in the AWS SDK
 * Important to note: We're working with a library no different from mongoose. We just need to find the functions that do what we want.
 * ``` canHandle() ``` The canHandle function detects if the incoming request is an IntentRequest, and returns true if the intent 
+* [Link to page](https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-nodejs/develop-your-first-skill.html)
