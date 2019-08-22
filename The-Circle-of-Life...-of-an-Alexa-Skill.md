@@ -48,7 +48,7 @@ Key vocab review:
 * intent - unique actions within that Alexa skill
 
 ### Don't worry, there's a UML for this
-_pending approval here on github_
+![UML of interaction](https://github.com/phoebe-assistant/phoebe-assistant/blob/dev/assets/img/workflow.jpg)
 
 
 Notes below will be reformatted into this wiki, as well as further reading.
