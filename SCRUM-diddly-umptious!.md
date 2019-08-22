@@ -1,5 +1,7 @@
 # working title 🦖
 
+![JIRAAAAAAA!](https://hackernoon.com/hn-images/1*5-f6rY2CN4DDBBg_c4Jn8Q.jpeg)
+
 We are working our way to becoming a team with an _**agile** mindset_. We can use a _**scrum** framework_ to help us start thinking and working that way.
 
 By working this way, we can build agile principles, like continuous improvement, into our everyday habits.
