@@ -7,8 +7,8 @@ https://forums.developer.amazon.com/questions/165311/alexa-custom-skill-contains
 * Notification.timestamp
 * Specifies the time at which a notification is created or applicable (past, present, or future).
 
-### B. `setInterval` - https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
-`setInterval()` - an event happens every (`value` milliseconds)
+### B. `setInterval()` - https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
+`setInterval()` - an event happens every (`value` milliseconds); countdown backwards!
 
 Video: https://www.youtube.com/watch?v=MLtAMg9_Svw
 
