@@ -1,4 +1,4 @@
-During my research, a lot of people have complained that there is no built-in timers for a skill which sucks.
+During my research, a lot of people have complained that there are no built-in timers for a skill which sucks.
 https://forums.developer.amazon.com/questions/165311/alexa-custom-skill-contains-a-timer.html
 
 ## Possible options for timer:
