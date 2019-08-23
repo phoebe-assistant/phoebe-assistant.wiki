@@ -3,11 +3,11 @@ https://forums.developer.amazon.com/questions/165311/alexa-custom-skill-contains
 
 ## Possible options for timer:
 
-### Notification API - https://developer.mozilla.org/en-US/docs/Web/API/notification
+### A. Notification API - https://developer.mozilla.org/en-US/docs/Web/API/notification
 * Notification.timestamp
 * Specifies the time at which a notification is created or applicable (past, present, or future).
 
-### `setInterval` - https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
+### B. `setInterval` - https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
 `setInterval()` - an event happens every (`value` milliseconds)
 
 Video: https://www.youtube.com/watch?v=MLtAMg9_Svw
