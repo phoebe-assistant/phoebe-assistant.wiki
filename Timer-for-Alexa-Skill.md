@@ -18,7 +18,7 @@ Pseudo:
 * create a function (`myTimer`) that increments `count` (count++)
 * have the user's `input` subtracted by `count`
 * if `input` equals `counter`, //do something
-* have a `setInterval()` calling `myTimer` every second `1000` millisecond
+* have a `setInterval()` calling `myTimer` every second (`1000` millisecond)
 * have the option to pause and resume timer
 * have the option to stop timer and return value
 
