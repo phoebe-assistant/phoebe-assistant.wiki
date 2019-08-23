@@ -10,9 +10,16 @@ Specifies the time at which a notification is created or applicable (past, prese
 ### `setInterval` - https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
 `setInterval()` - an event happens every (`value` milliseconds)
 
+Video: https://www.youtube.com/watch?v=MLtAMg9_Svw
+
 Pseudo:
 * create a `counter` set to 0
 * create another variable for the user's `input`
-* create a function (`myFunction`) that increments `count` (count++)
+* create a function (`myTimer`) that increments `count` (count++)
 * have the user's `input` subtracted by `count`
-* have a `setInterval()` calling `myFunction` every second `1000` millisecond
+* if `input` equals `counter`, //do something
+* have a `setInterval()` calling `myTimer` every second `1000` millisecond
+* have the option to pause and resume timer
+* have the option to stop timer and return value
+
+
