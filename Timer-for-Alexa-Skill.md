@@ -11,8 +11,8 @@ Specifies the time at which a notification is created or applicable (past, prese
 `setInterval()` - an event happens every (`value` milliseconds)
 
 Pseudo:
-create a `counter` set to 0
-create another variable for the user's `input`
-create a function (`myFunction`) that increments `count` (count++)
-have the user's `input` subtracted by `count`
-have a `setInterval()` calling `myFunction` every second `1000` millisecond
+* create a `counter` set to 0
+* create another variable for the user's `input`
+* create a function (`myFunction`) that increments `count` (count++)
+* have the user's `input` subtracted by `count`
+* have a `setInterval()` calling `myFunction` every second `1000` millisecond
