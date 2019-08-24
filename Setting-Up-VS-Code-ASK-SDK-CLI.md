@@ -22,12 +22,22 @@
 * Open command palette > search AWS > choose AWS: Connect to AWS > Choose a profile
 * Open the sidebar and select or add regions
 
+### Installing the AWS SAML CLI
+
+* Guide for [Windows](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install-windows.html) or [Mac](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install-mac.html)
+* [Create an Amazon S3 bucket](https://docs.aws.amazon.com/quickstarts/latest/s3backup/step-1-create-bucket.html)
+  * [Navigate to S3 site](https://aws.amazon.com/s3/?hp=tile&so-exp=below)
+  * Create bucket > Set name and region > Leave configure and set permissions sections blank > Review and create bucket
+
+### [Install Docker](https://docs.docker.com/docker-for-mac/install/)
+
+* 
+
 ### Configure Your Toolchain
 
 * You can set up a toolchain for multiple programming languages. We will only cover Node.js here.
   * Ensure that you have the Toolkit for VS Code installed
   * Open an AWS SAM ([Serverless Application Model](https://docs.aws.amazon.com/serverless-application-model/)) application, or [create one](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/create-sam.html#create-serverless-app)
 * To create a SAM application, do the following:
-  * Open command palette > search AWS > choose AWS: Create new SAM application
-  * Must have AWS SAM CLI installed. Guide for [Windows](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install-windows.html) or [Mac](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install-mac.html)
+  * Open command palette > search AWS > choose AWS: Create new SAM application (must have previously installed the AWS SAML CLI
   * 
