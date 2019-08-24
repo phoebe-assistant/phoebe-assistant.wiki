@@ -31,13 +31,24 @@
 
 ### [Install Docker](https://docs.docker.com/docker-for-mac/install/)
 
-* 
+* It's easy, just go through the steps on the website.
+
+### Code Lens Roundup Installation
+
+* Open command palette > search code lens > install "Code Lens Roundup"
 
 ### Configure Your Toolchain
 
-* You can set up a toolchain for multiple programming languages. We will only cover Node.js here.
+* You can set up a toolchain for multiple programming languages. I will only cover Node.js here.
   * Ensure that you have the Toolkit for VS Code installed
   * Open an AWS SAM ([Serverless Application Model](https://docs.aws.amazon.com/serverless-application-model/)) application, or [create one](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/create-sam.html#create-serverless-app)
 * To create a SAM application, do the following:
   * Open command palette > search AWS > choose AWS: Create new SAM application (must have previously installed the AWS SAML CLI
-  * 
+  * Use nodejs10.x
+  * Choose folder location, and name it
+  * When the project is created, the application will be added to your current workspace
+
+### Run/Debug the Serverless Application
+
+* Make sure you have CodeLens installed
+* Just above your exports.lambdaHandler function, there should be an option to "Run Locally" > Run this and you should see your response in the VS Code Terminal (in Output tab) upon completion.
