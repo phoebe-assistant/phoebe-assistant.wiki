@@ -2,7 +2,7 @@
 >  - the life cycle of Alexa/user communication
 >  - the major components involved in building a skill
 >  - the anatomy of an Alexa command and how it ties into the two bullets above this one
->  - or just jump down to Jonny's cheatsheet
+>  - or just jump down to [Jonny's Cheatsheet](#Cheat-sheet)
 
 Before we dive in, know that Alexa is a device that acts as an interface for translating your speech request to a server, and translating the server's response into a speech response for you.
 
