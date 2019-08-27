@@ -15,4 +15,4 @@ Video: https://www.youtube.com/watch?v=MLtAMg9_Svw
 With Alexa, if you’re not answering the user within 7.5 seconds, Alexa will respond with a failure message for you. Also, it's not configurable.
 `setInterval()` or `setTimeOut()` not a viable option anymore.
 
-
+Pivoting away from this project due to Alexa not being able to listen for keywords during a speech for a certain amount of time.
